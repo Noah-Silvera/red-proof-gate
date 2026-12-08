@@ -1,0 +1,13 @@
+{
+  "name": "red-proof-gate",
+  "owner": {
+    "name": "Noah Silvera"
+  },
+  "plugins": [
+    {
+      "name": "red-proof-gate",
+      "source": "./",
+      "description": "A red-first TDD gate for jj repos: proves a slice by running its new tests against the red commit (must fail) and the green commit (must pass), with an audit of the verdict log."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "red-proof-gate",
+  "version": "0.1.0",
+  "description": "A red-first TDD gate for jj repos: proves a slice by running its new tests against the red commit (must fail) and the green commit (must pass), with an audit of the verdict log.",
+  "author": {
+    "name": "Noah Silvera"
+  },
+  "license": "MIT"
+}
